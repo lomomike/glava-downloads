@@ -12,7 +12,7 @@
 <body>
   <header class="masthead wrap">
     <a class="brand" href="#top" aria-label="Глава, в начало страницы"><img src="assets/icon.png" width="40" height="40" alt="">Глава</a>
-    <nav aria-label="Навигация"><a class="inside-link" href="#inside">Внутри приложения</a><a class="nav-action" href="#download">Скачать</a></nav>
+    <nav aria-label="Навигация"><a class="inside-link" href="#inside">Внутри приложения</a><a class="inside-link" href="#whats-new">Что нового</a><a class="nav-action" href="#download">Скачать</a></nav>
   </header>
   <main id="top">
     <section class="hero wrap" aria-labelledby="headline">
@@ -27,7 +27,7 @@
           </a>
           <a class="button apk" href="https://github.com/lomomike/glava-downloads/releases/latest/download/glava.apk">Скачать APK</a>
         </div>
-        <p class="compatibility">Для Android 8.0 и новее</p>
+        <p class="compatibility">Версия 1.1.0 · Для Android 8.0 и новее</p>
       </div>
       <figure class="art">
         <img src="assets/book-landscape.jpg" width="1350" height="900" fetchpriority="high" alt="Книжная гравюра. Страницы раскрытой книги переходят в реку среди елей и гор.">
@@ -35,9 +35,10 @@
       </figure>
     </section>
     <div class="features"><div class="wrap feature-grid">
-      <article><span class="glyph books" aria-hidden="true"><i></i><i></i><i></i></span><div><h2>Своя библиотека</h2><p>MP3, M4A и M4B из ваших папок</p></div></article>
+      <article><span class="glyph books" aria-hidden="true"><i></i><i></i><i></i></span><div><h2>Своя библиотека</h2><p>MP3, M4A, M4B, Ogg, Opus и <span class="nowrap">AMR-WB</span> из ваших папок</p></div></article>
       <article><span class="glyph mark" aria-hidden="true"></span><div><h2>Последнее место</h2><p>Плеер запоминает, где вы остановились</p></div></article>
       <article><span class="glyph moon" aria-hidden="true"></span><div><h2>Таймер сна</h2><p>На время или до конца главы</p></div></article>
+      <article><span class="glyph car" aria-hidden="true"></span><div><h2>Android Auto</h2><p>Книги и главы в медиаплеере машины</p></div></article>
     </div></div>
     <section id="inside" class="screens wrap" aria-labelledby="screens-title">
       <div class="section-head"><h2 id="screens-title">Внутри приложения</h2><span class="flourish" aria-hidden="true">❦</span></div>
@@ -59,6 +60,17 @@
         <figure><div class="screen-box blue"><img loading="lazy" src="assets/settings-dark.png" width="315" height="700" alt="Настройки приложения, в разделе «Оформление» выбрана тёмная тема"></div><figcaption><h3>Оформление</h3><p>Откройте «Настройки» → «Оформление» → «Тема».</p></figcaption></figure>
       </div>
       </fieldset>
+    </section>
+    <section id="whats-new" class="news wrap" aria-labelledby="news-title">
+      <div class="section-head"><h2 id="news-title">Что нового в 1.1.0</h2><span class="flourish" aria-hidden="true">❦</span></div>
+      <ul>
+        <li><strong>Ogg Vorbis, Ogg Opus и <span class="nowrap">AMR-WB</span></strong> — новые форматы рядом с MP3, M4A и M4B.</li>
+        <li><strong>Названия глав и чтец из тегов</strong> — для книг без встроенного оглавления; чтец виден в списке глав.</li>
+        <li><strong>Быстрее импорт</strong> — особенно для записей <span class="nowrap">AMR-WB</span>.</li>
+        <li><strong>Обложка из любой картинки</strong> в папке книги, если нет отдельного файла обложки.</li>
+        <li><strong>Короткая подпись главы</strong> в плеере: «41 из 64» вместо «Глава 41 из 64».</li>
+      </ul>
+      <p class="news-note">Уже стоит «Глава»? После обновления откройте книгу и нажмите «Обновить список файлов» — появятся названия глав из тегов и новые обложки. Позиции и закладки сохраняются. <a href="https://github.com/lomomike/glava-downloads/releases/tag/v1.1.0">Страница релиза с контрольной суммой файла</a>.</p>
     </section>
   </main>
   <footer class="wrap"><span class="footer-brand">Глава</span><a href="#top">К началу страницы</a></footer>
